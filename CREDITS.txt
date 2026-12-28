@@ -9,7 +9,7 @@
 4. 配乐：Scott Buckley 的二十五首曲子（CC BY 4.0，可以用、可以改，要署名），逐首列在最后。游戏和预告片里把它们剪短过、调过音量
 5. 人声：主角和大副的中文配音由 VoxCPM2（Apache License 2.0）在本机合成。游戏英文配音及预告片英文旁白由 OpenAI Sound 合成。
 6. 思源宋体 Source Han Serif，© 2017-2024 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'（SIL Open Font License 1.1）https://scripts.sil.org/OFL
-7. 标题题字取自 Ma Shan Zheng，Copyright 2018 The Ma Shan Zheng Project Authors (https://github.com/googlefonts/mashanzheng)，SIL Open Font License 1.1。
+7. OVERWINTER 英文字标与航海罗盘为游戏制作，标题中的中文与年份取自思源宋体。
 8. 载入画面插画由 OpenAI 图像工具生成。
 
 下面是引擎和它带的程序库的许可原文。

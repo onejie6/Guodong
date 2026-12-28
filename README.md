@@ -1,27 +1,40 @@
-# 过冬 · 1846
+# 过冬 · OVERWINTER 1.5
 
 仅供娱乐，非授权禁止商用 qwq
 
-![《过冬》标题画面，暮色中亮着灯的帆船被封在冰湾里](images/winter.jpg)
+**[下载 Windows 版](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-Windows-x64.zip)　·　[下载 Mac 版](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-macOS-arm64.zip)　·　[下载预告片](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-trailer.mp4)　·　[玩法指南](GUIDE.md)**
+
+[![1846 年，一名船员提灯走向困在浮冰里的探险船](images/overwinter.png)](https://github.com/onejie6/Guodong/releases/tag/v1.5.0)
 
 一八四六年，你的船冻在了海湾里。船壳破了，舵轮丢了，主帆也被风撕开了。太阳下山前，你得先给自己盖一间能生火的屋子。
 
-《过冬》是一款第一人称单人生存游戏。你可以顺着蹄印去追驯鹿，在冰上凿洞钓鱼，也可以把雪橇串起来，把一整片林子的木头运回家。等船修好、冰面裂开，就轮到你掌舵了。
+《过冬》是一款第一人称单人生存游戏。你可以顺着蹄印追驯鹿，在冰上凿洞钓鱼，也可以串起几辆雪橇，把木头一趟运回家。等船修好、冰面裂开，就轮到你掌舵了。
 
 ## 下载游戏
 
-| 版本 | 适用电脑 | 解压后打开 |
+| 1.5 正式版 | 适用电脑 | 完整解压后打开 |
 | --- | --- | --- |
-| [下载 Windows 版](https://github.com/onejie6/Guodong/releases/download/v1.3.0/Guodong-1.3-Windows-x64.zip) | Windows 10 / 11，Intel 或 AMD 64 位，支持 Vulkan | `Guodong.exe` |
-| [下载 Mac 版](https://github.com/onejie6/Guodong/releases/download/v1.3.0/Guodong-1.3-macOS-arm64.zip) | Apple 芯片，macOS 12 或更高版本 | `过冬.app` |
+| [Windows x64 · 405 MB](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-Windows-x64.zip) | Windows 10 / 11，Intel 或 AMD 64 位，支持 Vulkan | `Guodong.exe` |
+| [macOS arm64 · 381 MB](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-macOS-arm64.zip) | Apple 芯片，macOS 12 或更高版本 | `过冬.app` |
 
-[预告片 · 1 分 47 秒 · 英文旁白与中英字幕](https://github.com/onejie6/Guodong/releases/download/v1.3.0/Guodong-1.3-trailer.mp4)　·　[发布说明与文件校验](https://github.com/onejie6/Guodong/releases/tag/v1.3.0)　·　[完整玩法指南](GUIDE.md)
+只需下载对应系统的 ZIP。Windows 版请把 `Guodong.exe` 和 `Guodong.pck` 放在同一文件夹。GitHub 自动生成的 Source code 压缩包里只有说明和图片。
 
-只需下载对应系统的游戏压缩包。这个仓库用于发布成品和指南，GitHub 自动生成的 Source code 压缩包里没有游戏。
+首次启动时，画面下方的小船会标出加载进度。进入主菜单后，可以选择画质、修船期限和中英文配音，也可以关掉配音，保留中文字幕。
 
-- **Windows** 请先完整解压，保留同一文件夹里的 `Guodong.exe` 和 `Guodong.pck`。
-- **Mac** 目前仅支持 Apple 芯片。
-- **首次启动** 显卡需要准备光影，画面下方的小船会标出加载进度。有些步骤需要等一会儿。进入主菜单后可以切换画质、中文或英文配音，也可以关闭配音、保留中文字幕。
+[发布说明](https://github.com/onejie6/Guodong/releases/tag/v1.5.0)　·　[SHA-256 校验文件](https://github.com/onejie6/Guodong/releases/download/v1.5.0/SHA256SUMS.txt)　·　[完整玩法指南](GUIDE.md)
+
+## 新版预告片
+
+[下载 1080p 分享版 · 145 MB](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-trailer.mp4)　·　[下载 1440p 高清版 · 734 MB](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-trailer-1440p.mp4)
+
+两版内容相同，全长 1 分 47 秒，60 帧，英文旁白配中英双语字幕。林中奔跑、挥斧、搭屋、凿冰和狩猎等镜头都用 1.5 版重新录制。
+
+## 1.5 更新了什么
+
+- **砍树。** 连续挥斧时，双手顺着回弹带起下一斧，斧口能看到背阴的切面。近处的[雪林](images/forest.png)能看清树皮的沟纹和枝头成簇的积雪。
+- **盖屋。** [炉边的地板](images/hearth.png)换成错缝铺设的长木板，板面有深浅不同的木纹和磨痕。屋顶按覆盖面积用料，2×2 格用 6 根木头，3×2 格用 8 根。
+- **冰钓。** 生好火后，任务提示会带你认识冰钓。做一根鱼竿，用斧头凿开冰面，等红漂沉下去再提竿。
+- **界面。** 开场换上冰海探险船与航海罗盘。左下角的三枚圆表用白描图标和彩色弧线表示体温、饱腹和生命。
 
 ## 第一个冬天
 
@@ -45,7 +58,7 @@
 | I / Q / F | 背包与制作、吃东西、提灯 |
 | P / Esc | 拍照、暂停与存档 |
 
-左下角三枚圆表分别显示体温、饱腹和生命。下方白条是体力，跑步、挥斧和拉弓都会消耗它。耗尽后慢走一会儿，白条回到金色标记就能再跑。
+圆表下方的白条是体力，满时会隐藏。跑步、挥斧和拉弓都会消耗体力。耗尽后慢走一会儿，白条回到金色标记就能再跑。
 
 ## 存档与反馈
 
@@ -60,6 +73,6 @@
 
 ## 制作与许可
 
-使用 Godot 4.8 制作。模型与贴图部分来自 Poly Haven。题字取自 Ma Shan Zheng，正文使用思源宋体。游戏包含合成配音，载入画面为生成插画。
+使用 Godot 4.8 制作。模型与贴图部分来自 Poly Haven。英文标题与罗盘为游戏专门绘制，中文标题和正文使用思源宋体。游戏包含合成配音，载入画面为生成插画。
 
 游戏与预告片配乐由 [Scott Buckley](https://www.scottbuckley.com.au/) 创作，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可。预告片使用 [Vanguard](https://www.scottbuckley.com.au/library/vanguard/) 和 [Decoherence](https://www.scottbuckley.com.au/library/decoherence/)，经过剪辑与混音。所有音乐曲目、声音来源、字体和引擎许可详见[完整署名与许可](CREDITS.txt)。
