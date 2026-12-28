@@ -27,7 +27,7 @@
 
 [下载 1080p 分享版 · 145 MB](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-trailer.mp4)　·　[下载 1440p 高清版 · 734 MB](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-trailer-1440p.mp4)
 
-两版内容相同，全长 1 分 47 秒，60 帧，英文旁白配中英双语字幕。林中奔跑、挥斧、搭屋、凿冰和狩猎等镜头都用 1.5 版重新录制。
+两版内容相同，全长 1 分 47 秒，60 帧。
 
 ## 1.5 更新了什么
 
