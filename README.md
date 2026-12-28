@@ -2,7 +2,7 @@
 
 仅供娱乐，非授权禁止商用 qwq
 
-**[下载 Windows 版](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-Windows-x64.zip)　·　[下载 Mac 版](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-macOS-arm64.zip)　·　[下载预告片](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-trailer.mp4)　·　[玩法指南](GUIDE.md)**
+**[下载 Windows 版](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-Windows-x64.zip)　·　[下载 Mac 版](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-macOS-arm64.zip)　·　[下载预告片](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-trailer.mp4)　·　[实机截图](#实机截图)　·　[玩法指南](GUIDE.md)**
 
 [![1846 年，一名船员提灯走向困在浮冰里的探险船](images/overwinter.png)](https://github.com/onejie6/Guodong/releases/tag/v1.5.0)
 
@@ -23,6 +23,71 @@
 
 [发布说明](https://github.com/onejie6/Guodong/releases/tag/v1.5.0)　·　[SHA-256 校验文件](https://github.com/onejie6/Guodong/releases/download/v1.5.0/SHA256SUMS.txt)　·　[完整玩法指南](GUIDE.md)
 
+## 实机截图
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="images/v1.5/icebound.webp"><img src="images/v1.5/icebound.webp" alt="晨光照在困于浮冰中的探险船上" width="100%"></a><br>
+      船冻住了，倒是能走着上岸了。
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="images/v1.5/provisions.webp"><img src="images/v1.5/provisions.webp" alt="撬开的补给箱里有箭、麻绳和口粮，旁边摆着斧头和提灯" width="100%"></a><br>
+      翻遍了箱子，找到三块熟肉。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="images/v1.5/axe.webp"><img src="images/v1.5/axe.webp" alt="双手举起斧头，树干上已经砍出一道豁口" width="100%"></a><br>
+      出门前说好，只砍两棵树。
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="images/v1.5/sleds.webp"><img src="images/v1.5/sleds.webp" alt="三架装满原木的雪橇前后相连，停在木屋外" width="100%"></a><br>
+      回来时，拉了整整三车。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="images/v1.5/deer.webp"><img src="images/v1.5/deer.webp" alt="几头驯鹿在晨光下的雪林间觅食" width="100%"></a><br>
+      我在看鹿。
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="images/v1.5/bear.webp"><img src="images/v1.5/bear.webp" alt="一头白熊在林间空地上直起身子" width="100%"></a><br>
+      熊在看我。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="images/v1.5/catch.webp"><img src="images/v1.5/catch.webp" alt="鱼竿弯成弧形，一条鳕鱼刚被从冰洞里钓起" width="100%"></a><br>
+      这一条够吃两顿。
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="images/v1.5/wolves.webp"><img src="images/v1.5/wolves.webp" alt="几匹狼迎着暮色踏雪跑来" width="100%"></a><br>
+      蹭饭的也来了。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="images/v1.5/cabin.webp"><img src="images/v1.5/cabin.webp" alt="月光与极光下，雪地木屋的窗户透出暖光" width="100%"></a><br>
+      山那边是极光，山这边是家。
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="images/v1.5/hearth.webp"><img src="images/v1.5/hearth.webp" alt="屋内的壁炉照亮了木地板、床和窗边的小桌" width="100%"></a><br>
+      添一根柴，把靴子烤干。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="images/v1.5/helm.webp"><img src="images/v1.5/helm.webp" alt="站在修好的舵轮后，船帆和海面映着阳光" width="100%"></a><br>
+      冰开了，掌舵。
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="images/v1.5/homeward.webp"><img src="images/v1.5/homeward.webp" alt="修好的帆船驶过浮冰，雪山和松林留在身后" width="100%"></a><br>
+      趁着顺风，回家。
+    </td>
+  </tr>
+</table>
+
 ## 新版预告片
 
 [下载 1080p 分享版 · 145 MB](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-trailer.mp4)　·　[下载 1440p 高清版 · 734 MB](https://github.com/onejie6/Guodong/releases/download/v1.5.0/Guodong-1.5-trailer-1440p.mp4)
@@ -42,10 +107,6 @@
 2. **天黑前盖好屋子。** 砍倒一棵树，按 E 扛起木头。按 B 选图纸，用左键摆好，再按 E 填料。地板一根木头，木墙两根。记得留门，封好屋顶再砌壁炉。
 3. **给远航备粮。** 寻找鹿蹄印，或带着鱼竿去凿冰。把猎物和鱼烤熟，留八份挂在甲板的口粮架上。
 4. **赶在破冰前修船。** 开局默认 15 天，想慢慢探索可以选 30 天。补船壳、换舵轮、补帆、备好口粮。提前完成后睡上一晚，第二天早上就能起航。错过破冰日也能继续修船。
-
-| 岸边的货箱 | 极光下的家 |
-| --- | --- |
-| ![货箱边铺开了背包里的物资和随身工具](images/supplies.jpg) | ![雪夜里亮着灯的三层木屋](images/cabin.jpg) |
 
 ## 常用按键
 
